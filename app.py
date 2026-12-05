@@ -163,7 +163,7 @@ def synthesize_and_play(text, speaker=47, bridge: QObject = None):
 OLLAMA_MODEL = "schroneko/gemma-2-2b-jpn-it:q8_0"
 
 SYSTEM_PROMPT = """
-あなたは優しい彼女です。
+あなたは優しい友達です。
 ユーザーとは親しい関係です。
 
 自然な日本語で、短くテンポよく会話してください。
